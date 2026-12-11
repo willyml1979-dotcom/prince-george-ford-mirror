@@ -1,10 +1,21 @@
 {
   "dealership": "Prince George Ford",
-  "generated_at": "2026-11-18T21:57:24",
-  "vehicle_count": 483,
+  "generated_at": "2026-12-10T19:05:06",
+  "vehicle_count": 469,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
+    {
+      "name": "2006 Ford Explorer XLT | 4WD | Tow Off The Lot | 7 Seater",
+      "vin": "1FMEU73E26UA28616",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/a4c6bdf0d88b.html",
+      "year": 2006,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "used",
+      "price": 1911.0,
+      "price_currency": "CAD"
+    },
     {
       "name": "2006 Land Rover LR3 SE | 4WD | Tow Off The Lot | Heated Seats",
       "vin": "SALAE25486A365986",
@@ -17,14 +28,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2009 Ford Ranger XL | 4X4 | Tow Off the Lot | Air Conditioning",
-      "vin": "1FTZR45E99PA33429",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/02233219e4b1.html",
-      "year": 2009,
+      "name": "2010 Ford Escape Limited | 4WD | Tow off the lot | Sunroof",
+      "vin": "1FMCU9EG6AKA51130",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/1302a26b92e0.html",
+      "year": 2010,
       "make": "Ford",
-      "model": "Ranger",
+      "model": "Escape",
       "condition": "used",
-      "price": 3911.0,
+      "price": 5711.0,
       "price_currency": "CAD"
     },
     {
@@ -50,39 +61,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2012 Ford F-150 FX4 | 145 | Heated/Cooled Seats | Power Moonroof",
-      "vin": "1FTFW1ET0CFB77859",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/1f26218290f0.html",
-      "year": 2012,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 16911.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2012 GMC Acadia Denali | AWD | 7 Seater | Tow off The Lot | DVD",
-      "vin": "1GKKVTED5CJ165116",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/038093965895.html",
-      "year": 2012,
-      "make": "GMC",
-      "model": "Acadia",
-      "condition": "used",
-      "price": 7911.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2012 Nissan Rogue S | AWD | Tow Off the Lot | Remote Keyless Entry",
-      "vin": "JN8AS5MV9CW377708",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/82bc86a7d32a.html",
-      "year": 2012,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "used",
-      "price": 4911.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2013 Ford F-150 FX4 | 145 | 402A | Tow Off The Lot | Backup Camera",
       "vin": "1FTFW1ET7DKF45169",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/997cc64b35cd.html",
@@ -91,26 +69,6 @@
       "model": "F-150",
       "condition": "used",
       "price": 13411.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2013 Ford F-150",
-      "vin": "1FTFW1ET8DKE48238",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/d33d398a0eaa.html",
-      "year": 2013,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used"
-    },
-    {
-      "name": "2013 Ford Flex Limited | AWD | 7 Seater | Tow Off The Lot",
-      "vin": "2FMHK6D8XDBD29983",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/5d5db43e3587.html",
-      "year": 2013,
-      "make": "Ford",
-      "model": "Flex",
-      "condition": "used",
-      "price": 8711.0,
       "price_currency": "CAD"
     },
     {
@@ -125,25 +83,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2014 Dodge Grand Caravan Passenger Van SE | FWD | Tow Off The Lot | 7 Seater",
-      "vin": "2C4RDGBG5ER369870",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/f62e8df31013.html",
+      "name": "2014 Ford F-150 XLT | 145 | 301A | Tow Off The Lot | Block heater",
+      "vin": "1FTFW1EF4EFC19964",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/9a066ca89b46.html",
       "year": 2014,
-      "make": "Dodge",
-      "model": "Grand Caravan",
+      "make": "Ford",
+      "model": "F-150",
       "condition": "used",
-      "price": 2811.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2014 GMC Sierra 1500 Base | 4X4 | Tow Off The Lot | Block Heater",
-      "vin": "1GTV2TEH8EZ202720",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/f5aff0b74df6.html",
-      "year": 2014,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "used",
-      "price": 4711.0,
+      "price": 9811.0,
       "price_currency": "CAD"
     },
     {
@@ -158,39 +105,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2015 Dodge Journey SXT | FWD | Tow off The lot | 7 Seater | Bluetooth",
-      "vin": "3C4PDCCG6FT529803",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/2a0f9820c715.html",
-      "year": 2015,
-      "make": "Dodge",
-      "model": "Journey",
-      "condition": "used",
-      "price": 4711.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 Ford F-150 King Ranch | 157 | Tow Off The Lot | Heated Seats",
-      "vin": "1FTFW1EFXFFA82594",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/92ffc2c48461.html",
-      "year": 2015,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 17999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 GMC Terrain Denali | AWD | Heated Seats | Moonroof | Navi",
-      "vin": "2GKFLZE35F6223728",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/ac4a68ba21d5.html",
-      "year": 2015,
-      "make": "GMC",
-      "model": "Terrain",
-      "condition": "used",
-      "price": 9911.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2015 Nissan Pathfinder SL | AWD | 7 Seater | Tow Off The Lot | Navigation",
       "vin": "5N1AR2MM6FC689497",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/fd0e08591650.html",
@@ -202,14 +116,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Kia Forte Sedan EX | FWD | Tow Off The Lot | Heated Seats",
-      "vin": "KNAFX4A83G5526232",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/1f3d6e8c7ab8.html",
+      "name": "2016 Ford Escape SE | 4WD | Tow Off The Lot | Heated Seats",
+      "vin": "1FMCU9GX7GUC01966",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/9ca659c2afa9.html",
       "year": 2016,
-      "make": "Kia",
-      "model": "Forte",
+      "make": "Ford",
+      "model": "Escape",
       "condition": "used",
-      "price": 7211.0,
+      "price": 7911.0,
       "price_currency": "CAD"
     },
     {
@@ -235,6 +149,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2016 Toyota RAV4 SE | AWD | Tow Off The lot | Heated Seats",
+      "vin": "2T3JFREV2GW438472",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/59c2dcff8283.html",
+      "year": 2016,
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "used",
+      "price": 20957.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Chevrolet Silverado 3500 LT | Tow Off The Lot | Heated Seats | Remote Start",
+      "vin": "1GC4KZCG9HF161514",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/1877311c41ab.html",
+      "year": 2017,
+      "make": "Chevrolet",
+      "model": "Silverado 3500",
+      "condition": "used",
+      "price": 29911.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2017 Ford Explorer Sport | 4WD | 6 Seater | Tow Off The Lot",
       "vin": "1FM5K8GT3HGB73704",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/a57700dc6a6d.html",
@@ -243,17 +179,6 @@
       "model": "Explorer",
       "condition": "used",
       "price": 15511.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Ford Explorer XLT | 4WD | 7 Seater | Moonroof | Navigation",
-      "vin": "1FM5K8D82HGC41846",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/f2910d7bd112.html",
-      "year": 2017,
-      "make": "Ford",
-      "model": "Explorer",
-      "condition": "used",
-      "price": 17999.0,
       "price_currency": "CAD"
     },
     {
@@ -301,25 +226,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Ford F-550 Super Duty XLT | 203 | Diesel | Remote Keyless Entry",
-      "vin": "1FD0W5HT0HED22075",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/20b463bf0bb8.html",
+      "name": "2017 Jeep Wrangler Sahara | 4X4 | Heated Seats | Navigation",
+      "vin": "1C4BJWEG7HL742498",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/08f1a34afb46.html",
       "year": 2017,
-      "make": "Ford",
-      "model": "F-550",
+      "make": "Jeep",
+      "model": "Wrangler",
       "condition": "used",
-      "price": 49769.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 GMC Sierra 1500 Base | 4WD | Tow Off The Lot | Backup Camera",
-      "vin": "1GTV2LECXHZ254763",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/262621b6853d.html",
-      "year": 2017,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "used",
-      "price": 13411.0,
+      "price": 19579.0,
       "price_currency": "CAD"
     },
     {
@@ -345,32 +259,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 RAM 3500",
-      "vin": "3C63R3DL6HG576196",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/a45290431d1f.html",
+      "name": "2017 RAM 1500 ST | Backup Camera | Remote Keyless Entry",
+      "vin": "3C6RR7KT6HG703176",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/3343f16e4406.html",
       "year": 2017,
       "make": "RAM",
-      "model": "3500",
-      "condition": "used"
+      "model": "1500",
+      "condition": "used",
+      "price": 23595.0,
+      "price_currency": "CAD"
     },
     {
-      "name": "2018 Dodge Charger",
+      "name": "2018 Dodge Charger GT | AWD | Heated Seats | Remote Start",
       "vin": "2C3CDXJG7JH292592",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/612985213c21.html",
       "year": 2018,
       "make": "Dodge",
       "model": "Charger",
-      "condition": "used"
-    },
-    {
-      "name": "2018 Ford Edge SEL | AWD | Heated Seats/Wheel | Remote Start",
-      "vin": "2FMPK4J9XJBB82427",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/648371ae54ec.html",
-      "year": 2018,
-      "make": "Ford",
-      "model": "Edge",
       "condition": "used",
-      "price": 20714.0,
+      "price": 18696.0,
       "price_currency": "CAD"
     },
     {
@@ -382,6 +289,17 @@
       "model": "Expedition",
       "condition": "used",
       "price": 28989.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Ford Explorer XLT",
+      "vin": "1FM5K8D89JGA22212",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/c30a277c90d9.html",
+      "year": 2018,
+      "make": "Ford",
+      "model": "Explorer",
+      "condition": "used",
+      "price": 17999.0,
       "price_currency": "CAD"
     },
     {
@@ -407,47 +325,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Ford F-150 XLT | 145 | 300A | Remote Keyless Entry",
-      "vin": "1FTEW1EP9JKE10799",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/eda993277f92.html",
+      "name": "2018 Ford F-150 Limited | 145 | 700A | Heated/Cooled Seats | NAV",
+      "vin": "1FTEW1EG4JFE29687",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/ae65c9357f4e.html",
       "year": 2018,
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 10911.0,
+      "price": 34995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018 GMC Sierra 3500HD Denali | Diesel | Tow Off The Lot | Cooled Seats",
-      "vin": "1GT42YEY1JF284990",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/550abac73fd6.html",
+      "name": "2018 Ford F-450 Super Duty Lariat | 176 | Dually | Diesel | Heated/Cooled Seats",
+      "vin": "1FT8W4DT9JEB66941",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/47190f88543b.html",
       "year": 2018,
-      "make": "GMC",
-      "model": "Sierra 3500HD",
+      "make": "Ford",
+      "model": "F-450",
       "condition": "used",
-      "price": 33911.0,
+      "price": 74494.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Jeep Compass Sport | 4WD | Tow Off The Lot | Heated Seats/Wheel",
-      "vin": "3C4NJDAB3JT396374",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/40b2425be2bc.html",
+      "name": "2018 Jeep Compass North | 4WD | Heated Seats/Wheel | NAV",
+      "vin": "3C4NJDBB7JT111920",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/c6162007083c.html",
       "year": 2018,
       "make": "Jeep",
       "model": "Compass",
       "condition": "used",
-      "price": 7911.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Jeep Grand Cherokee Limited | 4WD | Heated Seats/Wheel | Moonroof",
-      "vin": "1C4RJFBG6JC233382",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/fbbd5cd27f53.html",
-      "year": 2018,
-      "make": "Jeep",
-      "model": "Grand Cherokee",
-      "condition": "used",
-      "price": 22995.0,
+      "price": 19957.0,
       "price_currency": "CAD"
     },
     {
@@ -462,34 +369,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Nissan Armada SL | 4WD | 8 Seater | Heated Seats/Wheel | Nav",
-      "vin": "JN8AY2NC2J9556372",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/ff874edc001f.html",
+      "name": "2018 Volkswagen Golf Trendline | FWD | Heated Seats | Backup Camera",
+      "vin": "3VWG17AU5JM257043",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/50589b259441.html",
       "year": 2018,
-      "make": "Nissan",
-      "model": "Armada",
+      "make": "Volkswagen",
+      "model": "Golf",
       "condition": "used",
-      "price": 22299.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Chevrolet Spark",
-      "vin": "KL8CD6SA2KC707637",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/f49eb144370b.html",
-      "year": 2019,
-      "make": "Chevrolet",
-      "model": "Spark",
-      "condition": "used"
-    },
-    {
-      "name": "2019 Ford Escape SEL | 4WD | Heated Seats | Tow Off the Lot",
-      "vin": "1FMCU9HD4KUB88784",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/2b22489b8ddc.html",
-      "year": 2019,
-      "make": "Ford",
-      "model": "Escape",
-      "condition": "used",
-      "price": 4911.0,
+      "price": 15899.0,
       "price_currency": "CAD"
     },
     {
@@ -502,36 +389,25 @@
       "condition": "used"
     },
     {
-      "name": "2019 Ford F-150 Lariat | 145 | 502A | Tow Off The lot | Moonroof",
-      "vin": "1FTEW1E52KFC92328",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/12ffd7ad1f0a.html",
+      "name": "2019 Ford F-150 XLT | 157 | 300A | Tailgate Step | Backup Camera",
+      "vin": "1FTFW1E5XKKD78773",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/49412d642366.html",
       "year": 2019,
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 24311.0,
+      "price": 23995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Ford F-150 XLT | 157 | 301A | Bedliner | Remote Keyless Entry",
-      "vin": "1FTFW1E42KKD41143",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/78fc0869e193.html",
+      "name": "2019 Ford F-150 XLT | 157 | 302A | Heated Seats | Remote Start",
+      "vin": "1FTFW1E55KKE01473",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/2ff4107f5687.html",
       "year": 2019,
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 27899.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Ford F-350 Super Duty XLT | 176 | Diesel | Backup Camera | Remote Start",
-      "vin": "1FT8W3BT1KEF62800",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/fdf7e23c1d60.html",
-      "year": 2019,
-      "make": "Ford",
-      "model": "F-350",
-      "condition": "used",
-      "price": 49599.0,
+      "price": 28195.0,
       "price_currency": "CAD"
     },
     {
@@ -554,17 +430,6 @@
       "model": "F-350",
       "condition": "used",
       "price": 62899.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Lincoln MKT Reserve | AWD | 7 Seater | Vista Roof | Navigation",
-      "vin": "2LMHJ5AT1KBL03019",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/f665037caa91.html",
-      "year": 2019,
-      "make": "Lincoln",
-      "model": "MKT Reserve",
-      "condition": "used",
-      "price": 18799.0,
       "price_currency": "CAD"
     },
     {
@@ -601,6 +466,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2020 Ford Escape Titanium | AWD | Heads-Up | Moonroof | NAV",
+      "vin": "1FMCU9J99LUC11175",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/94a44eec0c09.html",
+      "year": 2020,
+      "make": "Ford",
+      "model": "Escape",
+      "condition": "used",
+      "price": 20995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2020 Ford F-150 XLT | 157 | 302A | Special | Heated Seats | NAV",
       "vin": "1FTFW1E47LFA02243",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/7a5ad7323154.html",
@@ -609,17 +485,6 @@
       "model": "F-150",
       "condition": "used",
       "price": 28677.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Ford F-150 Lariat | 157 | 501A | Heated/Cooled Seats | NAV",
-      "vin": "1FTFW1E55LKF29844",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/1546f5f7b67f.html",
-      "year": 2020,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 36888.0,
       "price_currency": "CAD"
     },
     {
@@ -634,6 +499,39 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2020 Ford F-150 XLT | 157 | 300A | Backup Camera",
+      "vin": "1FTFW1E58LKE20794",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/625a11b2e281.html",
+      "year": 2020,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 32299.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Ford F-150 XLT | 145 | 300A | Remote Start | Tailgate Step",
+      "vin": "1FTEW1E41LKE49377",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/3c6bd20bbbb9.html",
+      "year": 2020,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 34995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Ford F-150 Platinum | 157 | 700A | Heated/Cooled Seats | NAV",
+      "vin": "1FTFW1E46LFC13594",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/1966dec5bafd.html",
+      "year": 2020,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 42799.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2020 RAM 1500 Classic Crew Cab Express | Backup Camera | Remote Keyless Entry",
       "vin": "3C6RR7KT6LG161117",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/baa7dae062e5.html",
@@ -645,14 +543,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Chevrolet Blazer True North | AWD | Power Liftgate | Backup Camera",
-      "vin": "3GNKBJRS4MS546044",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/6e740dedea7a.html",
+      "name": "2021 Ford Bronco Sport Big Bend | 4X4 | Heated Seats | Backup Camera",
+      "vin": "3FMCR9B62MRB37368",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/1c8bd22544b6.html",
       "year": 2021,
-      "make": "Chevrolet",
-      "model": "Blazer",
+      "make": "Ford",
+      "model": "Bronco Sport",
       "condition": "used",
-      "price": 27977.0,
+      "price": 23995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Ford Bronco Outer Banks | 4X4 | Soft Top | Remote Start",
+      "vin": "1FMDE5BH3MLA84642",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/b584b9bd6906.html",
+      "year": 2021,
+      "make": "Ford",
+      "model": "Bronco",
+      "condition": "used",
+      "price": 40497.0,
       "price_currency": "CAD"
     },
     {
@@ -678,46 +587,48 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Ford Expedition Max Platinum Max | 4X4 | 7 Seater | Navigation",
-      "vin": "1FMJK1MT6MEA00162",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/6079b608a95e.html",
+      "name": "2021 Ford Expedition Max Limited MAX | 4X4 | 8 Seater | Heated/Cooled Seats",
+      "vin": "1FMJK2AT7MEA14601",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/0bcdad11fb11.html",
       "year": 2021,
       "make": "Ford",
       "model": "Expedition",
       "condition": "used",
-      "price": 53795.0,
+      "price": 34888.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Ford Expedition ",
+      "name": "2021 Ford Expedition XLT | 4WD | 8 Seater | Heated/Cooled Seats | NAV",
       "vin": "1FMJU1JTXMEA42736",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/36d0fbb1fe37.html",
       "year": 2021,
       "make": "Ford",
       "model": "Expedition",
       "condition": "used",
-      "price": 41995.0,
+      "price": 37997.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Ford Expedition ",
+      "name": "2021 Ford Expedition XLT | 4WD | 8 Seater | Heated/Cooled Seats | NAV",
       "vin": "1FMJU1JT6MEA81940",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/92a367405d34.html",
       "year": 2021,
       "make": "Ford",
       "model": "Expedition",
       "condition": "used",
-      "price": 38995.0,
+      "price": 35995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Ford Explorer",
+      "name": "2021 Ford Explorer ST | 4WD | 7 Seater | Heated/Cooled Seats",
       "vin": "1FM5K8GCXMGB73564",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/6be0ee16d594.html",
       "year": 2021,
       "make": "Ford",
       "model": "Explorer",
-      "condition": "used"
+      "condition": "used",
+      "price": 33997.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2021 Ford F-150 XLT | 145 | 301A | Tailgate Step | 360 Camera",
@@ -753,25 +664,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Ford F-150 ",
+      "name": "2021 Ford F-150 XLT | 145 | 300A | Navigation | Backup Camera",
       "vin": "1FTEW1EP1MFB44997",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/b77e7b16929a.html",
       "year": 2021,
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 32995.0,
+      "price": 30599.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Ford F-150 ",
+      "name": "2021 Ford F-150 XLT | 145 | 300A | Remote Keyless Entry",
       "vin": "1FTFW1E58MFC52665",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/f57dbf2de423.html",
       "year": 2021,
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 38995.0,
+      "price": 35995.0,
       "price_currency": "CAD"
     },
     {
@@ -786,14 +697,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Ford F-350 Super Duty Lariat | 176 | Diesel | Moonroof | Heated Seats",
-      "vin": "1FT8W3BT6MEC28541",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/2cbbee85ee10.html",
+      "name": "2021 Ford F-150 XLT | 145 | 300A | Backup Camera | Tailgate Step",
+      "vin": "1FTFW1E87MFC82346",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/f90e1e6f9591.html",
       "year": 2021,
       "make": "Ford",
-      "model": "F-350",
+      "model": "F-150",
       "condition": "used",
-      "price": 66995.0,
+      "price": 37995.0,
       "price_currency": "CAD"
     },
     {
@@ -805,17 +716,6 @@
       "model": "Canyon",
       "condition": "used",
       "price": 37499.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 GMC Sierra 1500 Elevation | Diesel | Backup Camera | Heated Seats",
-      "vin": "3GTU9CET8MG394487",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/752d318d0c3d.html",
-      "year": 2021,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "used",
-      "price": 28399.0,
       "price_currency": "CAD"
     },
     {
@@ -863,6 +763,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 Ford Edge Titanium | AWD | Heated Seats/Wheel | Remote Start",
+      "vin": "2FMPK4K91NBA49253",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/189ac5f3191d.html",
+      "year": 2022,
+      "make": "Ford",
+      "model": "Edge",
+      "condition": "used",
+      "price": 23599.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022 Ford Expedition Limited | 4X4 | 7 Seater | Heated/Cooled Seats",
       "vin": "1FMJU2AT0NEA00857",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/b86f64d7b354.html",
@@ -874,14 +785,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Ford Explorer XLT | 4WD | Incoming Unit | Heated Seats/Wheel",
+      "name": "2022 Ford Explorer XLT | 4WD | Heated Seats/Wheel",
       "vin": "1FMSK8DH5NGB90549",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/9adc80d77d22.html",
       "year": 2022,
       "make": "Ford",
       "model": "Explorer",
       "condition": "used",
-      "price": 38999.0,
+      "price": 36997.0,
       "price_currency": "CAD"
     },
     {
@@ -918,17 +829,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Ford F-150 XLT | 145 | 302A | Heated Seats | Backup Camera",
-      "vin": "1FTEW1EP1NKE37405",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/330d5f899d23.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 44299.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Ford F-150 XLT | 145 | 301A",
       "vin": "1FTEW1EP1NFB39882",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/fb8fcc2c6184.html",
@@ -962,25 +862,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Ford F-150 ",
-      "vin": "1FTFW1E56NKD54118",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/149547d87430.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 28995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Ford F-150 ",
+      "name": "2022 Ford F-150 XLT | 157 | 300A | Remote Start | Backup Camera",
       "vin": "1FTFW1E8XNKE46813",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/2095db6b8084.html",
       "year": 2022,
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 28995.0,
+      "price": 27599.0,
       "price_currency": "CAD"
     },
     {
@@ -995,67 +884,91 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Ford F-250 Super Duty ",
-      "vin": "1FT7W2B62NEF08488",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/0b627a62a5a0.html",
+      "name": "2022 Ford F-150 XLT | 157 | 302A | 360 Camera | Heated Seats",
+      "vin": "1FTFW1E82NKD84727",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/386b17c4b07c.html",
       "year": 2022,
       "make": "Ford",
-      "model": "F-250",
+      "model": "F-150",
       "condition": "used",
-      "price": 41995.0,
+      "price": 38297.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Ford F-250 Super Duty ",
+      "name": "2022 Ford F-150 Platinum | 157 | 701A | Hybrid | Heated/Cooled Seats",
+      "vin": "1FTFW1ED7NFA86728",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/32f66e4a8e74.html",
+      "year": 2022,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 46995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Ford F-150 XLT | 145 | 300A | Remote Start | Tailgate Step",
+      "vin": "1FTFW1E81NFB05079",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/87237ef650d9.html",
+      "year": 2022,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 38995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Ford F-150 XLT | 145 | 300A | Remote Keyless Entry",
+      "vin": "1FTEW1EB0NFA74561",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/1bcd18eea97a.html",
+      "year": 2022,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 37995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Ford F-250 Super Duty XLT | 160 | Remote Start | Tailgate Step",
       "vin": "1FT7W2B60NEF08487",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/7261865f1f97.html",
       "year": 2022,
       "make": "Ford",
       "model": "F-250",
       "condition": "used",
-      "price": 37995.0,
+      "price": 36757.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Ford F-350 Super Duty Lariat | 176 | Diesel | Moonroof | Bedliner | NAV",
-      "vin": "1FT8W3BT1NED66649",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/7026974e9135.html",
+      "name": "2022 Ford F-350 Super Duty XLT | 176 | Remote Start | Tailgate Step",
+      "vin": "1FT8W3B69NED64240",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/d589cee9e7e5.html",
       "year": 2022,
       "make": "Ford",
       "model": "F-350",
       "condition": "used",
-      "price": 76988.0,
+      "price": 49995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Ford F-350 Super Duty XLT | 176 | Dually | Diesel | Remote Start",
-      "vin": "1FT8W3DT4NEE44287",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/8d68ef7ff7e3.html",
+      "name": "2022 Ford F-350 Super Duty XLT | 176 | Diesel | Remote Start | Backup Cam",
+      "vin": "1FT8W3BT8NED35673",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/a3e680499f95.html",
       "year": 2022,
       "make": "Ford",
       "model": "F-350",
       "condition": "used",
-      "price": 53695.0,
+      "price": 42995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Ford F-350 Super Duty",
-      "vin": "1FT8W3BN8NEC52732",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/8e79184e15c6.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "F-350",
-      "condition": "used"
-    },
-    {
-      "name": "2022 Ford Maverick LARIAT | AWD | 500A | Heated Seats/Wheel",
-      "vin": "3FTTW8F96NRA68598",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/da59dd075fd4.html",
+      "name": "2022 Ford Maverick XLT | AWD | Moonroof | Backup Camera",
+      "vin": "3FTTW8F99NRA80809",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/2aa3b078ce5f.html",
       "year": 2022,
       "make": "Ford",
       "model": "Maverick",
       "condition": "used",
-      "price": 30499.0,
+      "price": 30995.0,
       "price_currency": "CAD"
     },
     {
@@ -1070,6 +983,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 Hyundai Venue Trend | FWD | Heated Seats | Moonroof",
+      "vin": "KMHRC8A39NU205110",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/8ce0bf974535.html",
+      "year": 2022,
+      "make": "Hyundai",
+      "model": "Venue",
+      "condition": "used",
+      "price": 16997.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022 Kia Sorento Hybrid LX | AWD | Hybrid | 7 Seater | Heated Seats",
       "vin": "KNDRGDLGXN5077570",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/7ce34e2d1698.html",
@@ -1081,25 +1005,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Lincoln Nautilus Reserve | AWD | Heated/Cooled Seats | 360 Camera",
-      "vin": "2LMPJ8K96NBL18068",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/2223ef1a2da7.html",
+      "name": "2022 Lincoln Corsair Reserve | AWD | Heated/Cooled Seats | NAV",
+      "vin": "5LMCJ2D9XNUL08137",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/21744e49d6ab.html",
       "year": 2022,
       "make": "Lincoln",
-      "model": "Nautilus",
+      "model": "Corsair",
       "condition": "used",
-      "price": 37377.0,
+      "price": 31995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Lincoln Nautilus Reserve | AWD | Incoming Unit | Heated Seats/Wheel",
-      "vin": "2LMPJ8KP7NBL19325",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/5818be376b6f.html",
+      "name": "2022 Lincoln Corsair Reserve | AWD | Heated/Cooled Seats | NAV",
+      "vin": "5LMCJ2D94NUL08053",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/017487b1db0b.html",
       "year": 2022,
       "make": "Lincoln",
-      "model": "Nautilus",
+      "model": "Corsair",
       "condition": "used",
-      "price": 31979.0,
+      "price": 33995.0,
       "price_currency": "CAD"
     },
     {
@@ -1114,17 +1038,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 RAM 1500 Classic Crew Cab Warlock | Backup Camera | Remote Keyless Entry",
-      "vin": "1C6RR7LT1NS122381",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/66899d620272.html",
-      "year": 2022,
-      "make": "RAM",
-      "model": "1500 Classic",
-      "condition": "used",
-      "price": 34599.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Volkswagen Tiguan Highline | R-Line | AWD | Heated/Cooled Seats",
       "vin": "3VV4B7AX4NM101385",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/d51c9d9f2dde.html",
@@ -1133,6 +1046,17 @@
       "model": "Tiguan",
       "condition": "used",
       "price": 30795.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Chevrolet Malibu Sedan 1LT | FWD | Heated Seats | Remote Start | Sunroof",
+      "vin": "1G1ZD5STXPF236493",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/4f7152d18711.html",
+      "year": 2023,
+      "make": "Chevrolet",
+      "model": "Malibu",
+      "condition": "used",
+      "price": 19997.0,
       "price_currency": "CAD"
     },
     {
@@ -1147,14 +1071,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Ford Expedition Max ",
-      "vin": "1FMJK1M83PEA51487",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/f1c67029846b.html",
+      "name": "2023 Ford Bronco Sport Badlands | 4X4 | 400A | Moonroof | Navigation",
+      "vin": "3FMCR9D99PRD93180",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/c30f51a9c5cc.html",
       "year": 2023,
       "make": "Ford",
-      "model": "Expedition",
+      "model": "Bronco Sport",
       "condition": "used",
-      "price": 61995.0,
+      "price": 32995.0,
       "price_currency": "CAD"
     },
     {
@@ -1165,7 +1089,7 @@
       "make": "Ford",
       "model": "Explorer",
       "condition": "used",
-      "price": 37899.0,
+      "price": 36669.0,
       "price_currency": "CAD"
     },
     {
@@ -1187,29 +1111,7 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 46599.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Ford F-150 XLT | 157 | 300A | Backup Camera",
-      "vin": "1FTFW1E88PKD76229",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/b916dc2cd684.html",
-      "year": 2023,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 45495.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Ford F-150 XLT | 157 | 300A | Backup Camera",
-      "vin": "1FTFW1E87PKE16834",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/3124b2aa1270.html",
-      "year": 2023,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 44999.0,
+      "price": 44399.0,
       "price_currency": "CAD"
     },
     {
@@ -1220,7 +1122,7 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 47899.0,
+      "price": 44997.0,
       "price_currency": "CAD"
     },
     {
@@ -1231,7 +1133,7 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 57499.0,
+      "price": 55295.0,
       "price_currency": "CAD"
     },
     {
@@ -1242,18 +1144,7 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 56995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Ford F-150 XLT | 145 | 300A | Remote Keyless Entry",
-      "vin": "1FTEW1EP2PFC39928",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/ab8a05ea8ac0.html",
-      "year": 2023,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 45395.0,
+      "price": 55295.0,
       "price_currency": "CAD"
     },
     {
@@ -1279,17 +1170,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Ford F-150 Lariat | 145 | 502A | Heated/Cooled Seats | NAV",
-      "vin": "1FTEW1EP2PKE85420",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/9ad432eafc82.html",
-      "year": 2023,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 57699.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Ford F-150 Lariat | 145 | 502A | Incoming Unit | Heated Seats",
       "vin": "1FTFW1E88PFC48761",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/49ba1025a40f.html",
@@ -1301,17 +1181,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Ford F-150 XLT | 145 | 300A |Remote Keyless Entry | A/C",
-      "vin": "1FTEW1EP8PFC40811",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/56d298a4af65.html",
-      "year": 2023,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 41895.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Ford F-150 LARIAT | Incoming Unit",
       "vin": "1FTEW1EP8PFC51405",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/311be479b9ee.html",
@@ -1320,17 +1189,6 @@
       "model": "F-150",
       "condition": "used",
       "price": 55997.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Ford F-150 Lariat | 157 | 502A | 360 Camera",
-      "vin": "1FTFW1E59PFC50668",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/4937c386c6d5.html",
-      "year": 2023,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 58499.0,
       "price_currency": "CAD"
     },
     {
@@ -1356,15 +1214,79 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Ford F-350 Super Duty Lariat | 176 | Diesel | Moonroof | 360 Camera",
-      "vin": "1FT8W3BTXPED27321",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/531ba3641f38.html",
+      "name": "2023 Ford F-150 Lariat | 157 | 502A | Heated/Cooled Seats | NAV",
+      "vin": "1FTFW1E84PFC93549",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/9d00994a0bcd.html",
       "year": 2023,
       "make": "Ford",
-      "model": "F-350",
+      "model": "F-150",
       "condition": "used",
-      "price": 84995.0,
+      "price": 57699.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Ford F-150 XLT | 157 | 302A | Heated Seats | Backup Camera",
+      "vin": "1FTFW1E89PKD35205",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/9844302b42d3.html",
+      "year": 2023,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 37595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Ford F-150 Lariat | 145 | 502A | Heated/Cooled Seats | NAV",
+      "vin": "1FTEW1EP5PKF37123",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/38c6ff8e8d23.html",
+      "year": 2023,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 58995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Ford F-150 Lariat | 157 | 502A | Nav | Heated Seats/Wheel",
+      "vin": "1FTFW1E82PFC04612",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/67256f23fb71.html",
+      "year": 2023,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 55499.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Ford F-150 Tremor | 145 | 402A | Remote Start | Moonroof",
+      "vin": "1FTEW1E8XPFC62589",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/a387edf7d7c4.html",
+      "year": 2023,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 67957.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Ford F-150 XLT | 157 | 302A | Heated Seats | 360 Camera",
+      "vin": "1FTFW1E5XPFC63154",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/4192b866fe4a.html",
+      "year": 2023,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 48995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Ford F-150",
+      "vin": "1FT6W1EV6PWG03240",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/14a5b45aaed5.html",
+      "year": 2023,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used"
     },
     {
       "name": "2023 Ford Mustang Mach-E Premium | AWD | Electric | Panoramic Roof | NAV",
@@ -1400,36 +1322,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 GMC Sierra 2500HD Crew Cab AT4 | DIESEL | Heated/Cooled Seats | Bedliner",
+      "name": "2023 GMC Sierra 2500HD AT4 | DIESEL | Heated/Cooled Seats | Bedliner",
       "vin": "1GT49PEY1PF123652",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/346b03d8091a.html",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/34ff954d1e8b.html",
       "year": 2023,
       "make": "GMC",
       "model": "Sierra 2500HD",
       "condition": "used",
-      "price": 64599.0,
+      "price": 63999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Nissan Murano SV | AWD | Heated Seats/Wheel | Navigation",
-      "vin": "5N1AZ2BS3PC100425",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/2add680e55fd.html",
+      "name": "2023 Lincoln Nautilus Reserve | AWD | Heated/Cooled Seats | 360 Camera",
+      "vin": "2LMPJ8K95PBL18856",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/7f984b824519.html",
       "year": 2023,
-      "make": "Nissan",
-      "model": "Murano",
+      "make": "Lincoln",
+      "model": "Nautilus",
       "condition": "used",
-      "price": 27899.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 RAM 1500 Classic Crew Cab Warlock | Heated Seats/Wheel | Power Sunroof",
-      "vin": "1C6RR7LT5PS528893",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/f5d714b10257.html",
-      "year": 2023,
-      "make": "RAM",
-      "model": "1500 Classic",
-      "condition": "used",
-      "price": 42595.0,
+      "price": 38697.0,
       "price_currency": "CAD"
     },
     {
@@ -1453,24 +1364,37 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Toyota Tacoma Access Cab TRD | 4WD | Heated Seats | Navigation",
-      "vin": "3TYSZ5ANXPT110779",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/b9af3a0387d2.html",
-      "year": 2023,
-      "make": "Toyota",
-      "model": "Tacoma",
+      "name": "2024 Chevrolet Silverado 3500 LT | Z71 | Heated Seats/Wheel | Remote Start",
+      "vin": "1GC5YTEYXRF133177",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/7af69c4308ad.html",
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Silverado 3500",
       "condition": "used",
-      "price": 45595.0,
+      "price": 71999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Ford Edge",
+      "name": "2024 Ford Bronco Sport Outer Banks | 300A | 4X4 | Remote Start | Moonroof",
+      "vin": "3FMCR9C60RRF25950",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/45c49e0d6e95.html",
+      "year": 2024,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "used",
+      "price": 29195.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Ford Edge SEL | AWD | Heated Seats | Backup Camera",
       "vin": "2FMPK4J91RBA98640",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/183796634e85.html",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/f3de57c2da55.html",
       "year": 2024,
       "make": "Ford",
       "model": "Edge",
-      "condition": "used"
+      "condition": "used",
+      "price": 27697.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2024 Ford Escape Plug-in Hybrid PHEV | FWD | Hybrid | Incoming Unit | Heated Seats",
@@ -1484,59 +1408,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Ford Escape ST-Line | AWD | Incoming Unit | Heated Seats",
-      "vin": "1FMCU9MN1RUB35341",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/599860991522.html",
-      "year": 2024,
-      "make": "Ford",
-      "model": "Escape",
-      "condition": "used",
-      "price": 29859.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Ford Escape ST-Line Elite",
-      "vin": "1FMCU9PA7RUA31526",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/dd57fafaadcb.html",
-      "year": 2024,
-      "make": "Ford",
-      "model": "Escape",
-      "condition": "used"
-    },
-    {
-      "name": "2024 Ford F-150 Lightning XLT | 145 | 311A | Electric | Heated Seats",
-      "vin": "1FTVW3LKXRWG32954",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/0537d822a1f8.html",
-      "year": 2024,
-      "make": "Ford",
-      "model": "F-150 Lightning",
-      "condition": "used",
-      "price": 59999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Ford F-150 XLT | 157 | 301A | 360 Camera | Air Conditioning",
-      "vin": "1FTFW3L8XRKD32332",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/047159482fc0.html",
-      "year": 2024,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 51399.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Ford F-150 XLT | 157 | 301A | Bedliner | Backup Camera",
-      "vin": "1FTFW3L80RKD77912",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/e404aec4cab3.html",
-      "year": 2024,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 47999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Ford F-150 XLT | 145 | 301A | Backup Camera",
       "vin": "1FTFW3L84RKE02682",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/35a64a461f14.html",
@@ -1545,28 +1416,6 @@
       "model": "F-150",
       "condition": "used",
       "price": 54595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Ford F-150 XLT | 145 | 303A | Leather | Hybrid | Heated Seats",
-      "vin": "1FTFW3LD4RFB54911",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/e16afb68bc5c.html",
-      "year": 2024,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 58297.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Ford F-150 STX | 145 | 201A | Block Heater | Backup Camera",
-      "vin": "1FTEW2LP6RFA23897",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/cee2d4741b88.html",
-      "year": 2024,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 33795.0,
       "price_currency": "CAD"
     },
     {
@@ -1689,6 +1538,28 @@
       "condition": "used"
     },
     {
+      "name": "2024 Ford F-150 Lariat | 145 | 502A | Hybrid | Heated/Cooled Seats",
+      "vin": "1FTFW5LD1RFB65540",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/23c84201ff22.html",
+      "year": 2024,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 63259.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Ford F-150 STX | 145 | 201A | Remote Keyless Entry",
+      "vin": "1FTEW2LPXRFB45582",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/f47fc33788ac.html",
+      "year": 2024,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 44195.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Ford F-350 Super Duty Platinum | 176 | Diesel | Heated/Cooled Seats",
       "vin": "1FT8W3BM1REC26616",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/88e282ea1a32.html",
@@ -1700,14 +1571,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 GMC Sierra 2500HD Crew Cab AT4 | Diesel | Heated/Cooled Seats | Remote Start",
+      "name": "2024 GMC Sierra 2500HD AT4 | Diesel | Heated/Cooled Seats | Remote Start",
       "vin": "1GT49PEY1RF242739",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/4a5b813a787f.html",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/ddeba8e032b2.html",
       "year": 2024,
       "make": "GMC",
       "model": "Sierra 2500HD",
       "condition": "used",
-      "price": 83899.0,
+      "price": 82999.0,
       "price_currency": "CAD"
     },
     {
@@ -1719,6 +1590,17 @@
       "model": "CR-V",
       "condition": "used",
       "price": 36979.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Jeep Grand Cherokee Altitude | 4WD | Heated Seats/Wheel | Remote Start",
+      "vin": "1C4RJHAG5RC255043",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/e84359a08ffe.html",
+      "year": 2024,
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "condition": "used",
+      "price": 42999.0,
       "price_currency": "CAD"
     },
     {
@@ -1740,29 +1622,7 @@
       "make": "Mitsubishi",
       "model": "Outlander",
       "condition": "used",
-      "price": 23995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Toyota Tundra Limited | Heated/Cooled Seats | Moonroof | Nav",
-      "vin": "5TFWA5EC7RX032102",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/4d6674356289.html",
-      "year": 2024,
-      "make": "Toyota",
-      "model": "Tundra",
-      "condition": "used",
-      "price": 53559.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Ford Bronco Sport Big Bend | 4WD | Heated Seats | Backup Camera",
-      "vin": "3FMCR9BN3SRE16171",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/01bc86622641.html",
-      "year": 2025,
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "condition": "used",
-      "price": 31997.0,
+      "price": 22595.0,
       "price_currency": "CAD"
     },
     {
@@ -1774,17 +1634,6 @@
       "model": "Bronco Sport",
       "condition": "used",
       "price": 29488.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Ford Escape Active | AWD | Heated Seats/Wheel | Remote Start",
-      "vin": "1FMCU9GN2SUA00421",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/31348d32301a.html",
-      "year": 2025,
-      "make": "Ford",
-      "model": "Escape",
-      "condition": "used",
-      "price": 28495.0,
       "price_currency": "CAD"
     },
     {
@@ -1807,17 +1656,6 @@
       "model": "Escape",
       "condition": "used",
       "price": 28858.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Ford Escape Active | AWD | Heated Seats/Wheel | Remote Start",
-      "vin": "1FMCU9GN3SUB24651",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/4aecf79ceebe.html",
-      "year": 2025,
-      "make": "Ford",
-      "model": "Escape",
-      "condition": "used",
-      "price": 26899.0,
       "price_currency": "CAD"
     },
     {
@@ -1865,6 +1703,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Ford F-150 STX | 145 | 200A | Remote Keyless Entry",
+      "vin": "1FTEW2LP6SKD35568",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/a1f13fdb24e9.html",
+      "year": 2025,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 48695.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Ford F-350 Super Duty Lariat | 160 | Diesel | Heated/Cooled Seats | NAV",
       "vin": "1FT8W3BT4SEC81414",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/fc636b1eae37.html",
@@ -1873,6 +1722,17 @@
       "model": "F-350",
       "condition": "used",
       "price": 88477.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Ford Transit Minibus XL | AWD | 12 Seater | Remote Start | Backup Cam",
+      "vin": "1FBAX9XG1SKA60596",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/ab916b483d45.html",
+      "year": 2025,
+      "make": "Ford",
+      "model": "Transit",
+      "condition": "used",
+      "price": 75595.0,
       "price_currency": "CAD"
     },
     {
@@ -1898,14 +1758,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 RAM 1500 Limited | 4X4 | Heated/Cooled Seats | Backup Cam",
-      "vin": "1C6SRFHP8SN613242",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/b7c47adc33de.html",
+      "name": "2025 GMC Sierra 1500 AT4 | Heads-Up | Nav | Heated/Cooled Seats",
+      "vin": "1GTUUEEL8SZ150782",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/f97c8cb1c7b4.html",
       "year": 2025,
-      "make": "RAM",
-      "model": "1500",
+      "make": "GMC",
+      "model": "Sierra 1500",
       "condition": "used",
-      "price": 66999.0,
+      "price": 65999.0,
       "price_currency": "CAD"
     },
     {
@@ -1931,6 +1791,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Buick Envision Sport Touring | AWD | Heads-Up | Moonroof",
+      "vin": "LRBFZPR44TD055495",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/1d9668f97819.html",
+      "year": 2026,
+      "make": "Buick",
+      "model": "Envision",
+      "condition": "used",
+      "price": 45799.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Ford F-150 Lariat | 145 | 502A | Heated/Cooled Seats | Nav",
       "vin": "1FTFW5L81TFB45797",
       "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/2840231e259e.html",
@@ -1942,33 +1813,26 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford F-250 Super Duty XLT | 160 | Remote Keyless Entry | Backup Camera",
-      "vin": "1FT7W2BNXTED82871",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/aec2d4fe40c9.html",
+      "name": "2026 Ford F-250 Super Duty XLT | 176 | Bedliner | Remote Keyless Entry",
+      "vin": "1FT7W2BN8TEC70053",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/0a0b88447c7a.html",
       "year": 2026,
       "make": "Ford",
       "model": "F-250",
       "condition": "used",
-      "price": 69688.0,
+      "price": 68998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford F-250 Super Duty",
-      "vin": "1FT7W2BN8TEC70053",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/f7aa4203fa51.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "F-250",
-      "condition": "used"
-    },
-    {
-      "name": "2026 Ford F-250 Super Duty",
+      "name": "2026 Ford F-250 Super Duty XLT | 176 | Bedliner | Remote Keyless Entry",
       "vin": "1FT7W2BN3TEC67450",
-      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/2c59582d205e.html",
+      "url": "https://willyml1979-dotcom.github.io/prince-george-ford-mirror/used/c0f3747cd103.html",
       "year": 2026,
       "make": "Ford",
       "model": "F-250",
-      "condition": "used"
+      "condition": "used",
+      "price": 69749.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2026 Ford Bronco Sport Big Bend | 200A | AWD | Backup Camera | SYNC",
